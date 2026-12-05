@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-links">
+            <a href="index.html" class="active">Register Profile</a>
+            <a href="ProfileServlet">View All Profiles</a>
+        </div>
+        <h2>Personal Profile Registration</h2>
+        <form action="ProfileServlet" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID:</label>
+                <input type="text" id="studentId" name="studentId" required>
+            </div>
+
+            <div class="form-group">
+                <label for="programme">Programme:</label>
+                <input type="text" id="programme" name="programme" placeholder="e.g., CS240" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hobbies">Hobbies:</label>
+                <input type="text" id="hobbies" name="hobbies" placeholder="e.g., Reading, Gaming" required>
+            </div>
+
+            <div class="form-group">
+                <label for="bio">Short Self-Introduction:</label>
+                <textarea id="bio" name="bio" rows="4" required></textarea>
+            </div>
+
+            <button type="submit">Submit Profile</button>
+        </form>
+    </div>
+</body>
+</html>
