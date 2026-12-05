@@ -15,8 +15,17 @@ Student ID: 2025178523
 - **Search Functionality:** Filters student records dynamically by Student ID or Name (case-insensitive).
 
 ## Output Screenshots
+###Form Page
 ![Form Screenshot](screenshots/form2.jpeg)
+
+###Profile Page
 ![Profile Updated Screenshot](screenshots/profile2.jpeg)
+
+###All Profile Page
 ![All Profile Screenshot](screenshots/allprofile.jpeg)
+
+###Search Result Page
 ![Search Result Screenshot](screenshots/searchresult.jpeg)
+
+###Delete Profile Message
 ![Delete Profile Screenshot](screenshots/deleteprofile.jpeg)
