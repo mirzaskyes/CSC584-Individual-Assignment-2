@@ -3,7 +3,7 @@
 ## Project Description
 A database-driven Personal Profile Web Application built using the MVC architecture as part of the CSC584 course assignment requirements. It collects user profile information through an HTML form, encapsulates the data in a `ProfileBean` JavaBean, persists and retrieves records from an Apache Derby (Java DB) database via a Java Servlet and JDBC, and displays both individual submitted profiles and a searchable, manageable directory on JSP pages.
 
-##Author
+## Author
 Name: HARITH MIRZA BIN MADRADZI
 Student ID: 2025178523
 
@@ -15,17 +15,17 @@ Student ID: 2025178523
 - **Search Functionality:** Filters student records dynamically by Student ID or Name (case-insensitive).
 
 ## Output Screenshots
-###Form Page
+### Form Page
 ![Form Screenshot](screenshots/form2.jpeg)
 
-###Profile Page
+### Profile Page
 ![Profile Updated Screenshot](screenshots/profile2.jpeg)
 
-###All Profile Page
+### All Profile Page
 ![All Profile Screenshot](screenshots/allprofile.jpeg)
 
-###Search Result Page
+### Search Result Page
 ![Search Result Screenshot](screenshots/searchresult.jpeg)
 
-###Delete Profile Message
+### Delete Profile Message
 ![Delete Profile Screenshot](screenshots/deleteprofile.jpeg)
